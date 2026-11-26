@@ -1,0 +1,71 @@
+<section class="mod" id="modalidades" data-cena aria-labelledby="mod-titulo">
+  <div class="mod__palco" data-palco>
+    <div class="mod__quadro" data-passo-atual="0">
+      <h2 class="rotulo mod__rotulo" id="mod-titulo">Treino na Alcaida</h2>
+
+      <div class="mod__faixa" aria-hidden="true">
+        <div class="mod__nums">
+          <span class="mod__giga is-ativo"><span>01</span></span>
+          <span class="mod__giga"><span>02</span></span>
+          <span class="mod__giga"><span>03</span></span>
+        </div>
+        <div class="mod__nomes">
+          <span class="mod__giga is-ativo"><span>Força</span></span>
+          <span class="mod__giga"><span>Coach</span></span>
+          <span class="mod__giga"><span>Palco</span></span>
+        </div>
+      </div>
+
+      <!-- a peça pousa aqui e troca de forma a cada modalidade (uma forma por passo, na ordem) -->
+      <span class="vaga vaga--mod" data-vaga="modalidades" data-formas="halter kettlebell cronometro" data-preso></span>
+
+      <div class="mod__baixo">
+        <div class="mod__textos">
+          <article class="mod__passo is-ativo">
+            <h3>Musculação</h3>
+            <p>Salão inteiro de musculação, sem agendamento: chegou, treinou. Equipamento para treino pesado, com a nova abdutora articulada Scorpion e carga em anilhas.</p>
+          </article>
+          <article class="mod__passo">
+            <h3>Consultoria esportiva</h3>
+            <p>Acompanhamento com o coach Thauan Aguiar, além de personal trainer e nutricionista para quem quer ir além da ficha de treino.</p>
+          </article>
+          <article class="mod__passo">
+            <h3>7º Alcaida Classic</h3>
+            <p>O campeonato da casa e o primeiro passo no fisiculturismo. A sétima edição sobe ao palco em 20 de dezembro de 2026.</p>
+          </article>
+        </div>
+        <div class="mod__listas">
+          <ul class="mod__lista is-ativo">
+            <li style="--i:0">Treino sem agendamento</li>
+            <li style="--i:1">Abdutora articulada Scorpion</li>
+            <li style="--i:2">Carga em anilhas</li>
+            <li style="--i:3">Agachamento inverso</li>
+            <li style="--i:4">Wellhub e TotalPass</li>
+          </ul>
+          <ul class="mod__lista">
+            <li style="--i:0">Coach Thauan Aguiar</li>
+            <li style="--i:1">Personal trainer</li>
+            <li style="--i:2">Nutricionista</li>
+            <li style="--i:3">Funcional infantil</li>
+            <li style="--i:4">Suplementos na academia</li>
+          </ul>
+          <ul class="mod__lista">
+            <li style="--i:0">20 de dezembro de 2026</li>
+            <li style="--i:1">Primeira competição</li>
+            <li style="--i:2">Team Alcaida × Scorpion</li>
+            <li style="--i:3">Inscrição pelo WhatsApp</li>
+            <li style="--i:4">Bastidores no @team_alcaida</li>
+          </ul>
+        </div>
+        <div class="mod__nav">
+          <button class="mod__ir" type="button" data-ir="-1" aria-label="Modalidade anterior" disabled>
+            <svg class="seta" viewBox="0 0 16 16" aria-hidden="true"><path d="M14 8H3M7 3.5 2.5 8 7 12.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Anterior</span>
+          </button>
+          <button class="mod__ir" type="button" data-ir="1" aria-label="Próxima modalidade">
+            <span>Próxima</span><svg class="seta" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
