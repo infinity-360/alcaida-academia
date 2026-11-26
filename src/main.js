@@ -12,6 +12,7 @@ import { modalidades } from './motion/modalidades.js';
 import { horarios } from './motion/horarios.js';
 import { duvidas } from './motion/duvidas.js';
 import { contato } from './motion/contato.js';
+import { tour } from './motion/tour.js';
 import { criarPercurso } from './motion/percurso.js';
 
 const html = document.documentElement;
@@ -27,6 +28,7 @@ const cena = modalidades({ lenis });
 horarios();
 duvidas();
 contato();
+tour();
 
 // a peça 3D: o contexto é criado já, antes de esperar as fontes. Sem WebGL2, a página fica inteira, com um anel
 // desenhado no lugar da peça (classe .sem-peca).
