@@ -1,0 +1,7 @@
+/* Como chegar: o mapa do Google ocupando a largura do miolo. */
+.mapa__cabeca { margin-bottom: calc(36 * var(--su)); }
+.mapa__texto { margin-top: 14px; color: var(--apoio); }
+.mapa__quadro { display: grid; gap: 10px; }
+.mapa__quadro iframe { width: 100%; height: 460px; border: 0; background: var(--cartao); filter: grayscale(.35) contrast(1.05); }
+.mapa__quadro figcaption { font-size: 13px; color: var(--apoio); }
+@media (max-width: 760px) { .mapa__quadro iframe { height: 340px; } }

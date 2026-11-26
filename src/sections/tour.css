@@ -1,8 +1,7 @@
 /* Tour 360: o visualizador (tour/index.html) só carrega no iframe depois do clique, para não pesar a página. */
 .tour360__cabeca { margin-bottom: calc(36 * var(--su)); }
 .tour360__texto { margin-top: 14px; max-width: 52ch; color: var(--apoio); }
-.tour360__grade { display: grid; grid-template-columns: 2fr 1fr; gap: calc(20 * var(--su)); align-items: stretch; }
-.tour360__tela { position: relative; aspect-ratio: 16 / 9; background: var(--cartao); overflow: clip; }
+.tour360__tela { position: relative; aspect-ratio: 16 / 8; background: var(--cartao); overflow: clip; }
 .tour360__tela iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .tour360__capa { position: absolute; inset: 0; padding: 0; border: 0; background: none; cursor: pointer; }
 .tour360__capa img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.04); transition: transform 1.2s var(--entra), filter .6s; filter: brightness(.7); }
@@ -11,11 +10,4 @@
   height: 56px; padding: 0 26px; background: var(--acento); color: var(--sobre-acento); font: 600 16px/1 var(--f-texto); white-space: nowrap; }
 .tour360__play svg { width: 20px; height: 20px; }
 .tour360__cheia { margin-top: 20px; }
-.tour360__mapa { display: grid; grid-template-rows: 1fr auto; gap: 10px; min-height: 320px; }
-.tour360__mapa iframe { width: 100%; height: 100%; border: 0; background: var(--cartao); filter: grayscale(.35) contrast(1.05); }
-.tour360__mapa figcaption { font-size: 13px; color: var(--apoio); }
-@media (max-width: 760px) {
-  .tour360__grade { grid-template-columns: 1fr; gap: 24px; }
-  .tour360__tela { aspect-ratio: 4 / 5; }
-  .tour360__mapa { min-height: 0; grid-template-rows: 300px auto; }
-}
+@media (max-width: 760px) { .tour360__tela { aspect-ratio: 4 / 5; } }
